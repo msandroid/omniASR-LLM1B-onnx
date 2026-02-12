@@ -76,6 +76,10 @@ Pre-converted encoder and tokenizer:
 
 Files: `omniASR_LLM_300M_encoder.onnx`, `omniASR_tokenizer.model` (LLM-1B encoder can be converted with this repo)
 
+## Repository
+
+https://github.com/msandroid/omniASR-LLM1B-onnx
+
 ## License
 
 omniASR is by Meta. See [facebook/omniASR-LLM-1B](https://huggingface.co/facebook/omniASR-LLM-1B) for model license.
