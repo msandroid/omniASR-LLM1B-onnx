@@ -1,0 +1,8 @@
+# omniASR LLM-1B to ONNX conversion
+# Python 3.9+ required
+
+torch>=2.0
+omnilingual-asr
+onnx
+onnxruntime
+huggingface_hub
